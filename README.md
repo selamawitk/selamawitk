@@ -58,7 +58,6 @@
 
 * OpenAI API
 * LangChain
-* LangGraph
 * AI Agents
 * Payment Integrations (Stripe / Chapa)
 * Google APIs
